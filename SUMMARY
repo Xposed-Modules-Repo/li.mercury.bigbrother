@@ -1,1 +1,3 @@
-See which apps access private data and isolate selected apps with Jail. Requires root.
+记录应用的文件访问、设备标识读取和权限使用。通过 Jail 隔离应用存储、保护个人数据、限制联网。
+
+Privacy monitor and app isolation for rooted Android. Track file access, device identifiers and permission usage.
